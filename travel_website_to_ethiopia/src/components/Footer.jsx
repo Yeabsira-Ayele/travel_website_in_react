@@ -7,7 +7,7 @@ function Footer(){
           
             <div className="footer-main-container-each">
                 <h4>Discover Ethiopia</h4>
-                <p>Experience the birthplace of coffee, home to ancient civilizations, and land of 13 months of sunshine.</p>
+                <p>Experience the birthplace of coffee,<br></br> home to ancient civilizations, and <br></br>land of 13 months of sunshine.</p>
             </div>
         
             <div className="footer-main-container-each">
@@ -38,11 +38,11 @@ function Footer(){
                    <ul>
                     <li><h4>Contact Us</h4></li>
                     <li><a>info@discoverethiopia.com</a></li>
-                    <li><a>+ 251 000000</a></li>
-                   </ul>
-                  <ul className='for-social-media'>
+                    <li><a>+ 251 64804588</a></li>
+                   
+                  <li><ul className='for-social-media'>
   <li >
-    <a className="youT" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+    <a className="youT" href="https://www.youtube.com/watch?v=qrRQKW2-HRY" target="_blank" rel="noopener noreferrer">
       <i className='fab fa-youtube' />
     </a>
   </li>
@@ -69,8 +69,10 @@ function Footer(){
       <i className='fab fa-facebook-f' />
     </a>
   </li>
-</ul>
 
+</ul>
+</li>
+</ul>
             </div>
              
          

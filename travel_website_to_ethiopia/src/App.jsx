@@ -13,18 +13,7 @@ import Contact from './components/contact'
 function App() {
    const [contactOpen, setContactOpen] = useState(false) ;
   const [count, setCount] = useState(0)
-  
-
-
-  // return(<BrowserRouter>
-  //     <Routes>
-  //       <Route path='/' element={<}/>
-  //     </Routes>
-  // </BrowserRouter>);
-
-  return (<>
-
-   
+  return (<>  
   <Hero openContact={ () => setContactOpen(true)}/>
   <Navbar/>
   <Culture/>
@@ -33,9 +22,6 @@ function App() {
   { contactOpen && (
             <Contact closeContact={ () => setContactOpen(false)} />
   ) }
- 
-
- 
   </>);
 }
 
